@@ -1,0 +1,12 @@
+config_version=5
+[application]
+config/name="SpriteFrames Timing Lab"
+run/main_scene="res://Lab.tscn"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=480
+window/stretch/mode="canvas_items"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.07,0.08,0.13,1)
